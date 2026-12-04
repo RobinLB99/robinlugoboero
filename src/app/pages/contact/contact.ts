@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
 import { faLinkedin, faWhatsapp } from '@fortawesome/free-brands-svg-icons';
@@ -8,6 +8,7 @@ import { faLinkedin, faWhatsapp } from '@fortawesome/free-brands-svg-icons';
   standalone: true,
   imports: [FontAwesomeModule],
   templateUrl: './contact.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./contact.css'],
 })
 export class ContactComponent {
