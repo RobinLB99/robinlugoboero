@@ -45,8 +45,8 @@ src/app/
 ## 🚀 Instalación y Desarrollo
 
 ### Requisitos Previos
-- Node.js (v20+ recomendado)
-- Angular CLI `^21+`
+- Node.js (v24+ recomendado)
+- Angular CLI `^22+`
 
 ### Configuración local
 1. Clonar el repositorio:
