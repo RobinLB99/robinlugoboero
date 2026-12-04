@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faArrowRight, faComment } from '@fortawesome/free-solid-svg-icons';
@@ -8,6 +8,7 @@ import { faArrowRight, faComment } from '@fortawesome/free-solid-svg-icons';
   standalone: true,
   imports: [RouterLink, FontAwesomeModule],
   templateUrl: './home.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./home.css'],
 })
 export class HomeComponent {
