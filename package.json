@@ -9,7 +9,7 @@
     "test": "ng test",
     "deploy-github": "ng build --base-href /robinlugoboero/ && mv dist/Portafolio-v3/browser/index.csr.html dist/Portafolio-v3/browser/index.html && npx angular-cli-ghpages --dir=dist/Portafolio-v3/browser",
     "lint": "ng lint",
-    "serve:ssr:Portafolio-v3": "node dist/Portafolio-v3/server/server.mjs"
+    "serve:ssr": "node dist/Portafolio-v3/server/server.mjs"
   },
   "prettier": {
     "printWidth": 100,
@@ -24,10 +24,10 @@
     ]
   },
   "private": true,
-  "packageManager": "npm@11.12.1",
+  "packageManager": "npm@12.2.3",
   "engines": {
-    "node": "24.15.0",
-    "npm": "11.12.1"
+    "node": "24.23.0",
+    "npm": "12.2.3"
   },
   "dependencies": {
     "@angular/common": "^21.2.10",
