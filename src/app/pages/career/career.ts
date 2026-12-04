@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ExperienceService } from '../../services/experience/experience.service';
 import { EducationService } from '../../services/education/education.service';
@@ -12,6 +12,7 @@ import { Certificate } from '../../interfaces/certificate';
   standalone: true,
   imports: [CommonModule],
   templateUrl: './career.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './career.css',
 })
 export class CareerComponent {

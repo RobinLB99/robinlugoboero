@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faGithub, faGitlab, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 
@@ -7,6 +7,7 @@ import { faGithub, faGitlab, faLinkedin } from '@fortawesome/free-brands-svg-ico
   standalone: true,
   imports: [FontAwesomeModule],
   templateUrl: './footer.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./footer.css'],
 })
 export class Footer {
