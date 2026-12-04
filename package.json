@@ -9,7 +9,7 @@
     "test": "ng test",
     "deploy-github": "ng build --base-href /robinlugoboero/ && mv dist/Portafolio-v3/browser/index.csr.html dist/Portafolio-v3/browser/index.html && npx angular-cli-ghpages --dir=dist/Portafolio-v3/browser",
     "lint": "ng lint",
-    "serve:ssr": "node dist/Portafolio-v3/server/server.mjs"
+    "serve:ssr": "NG_ALLOWED_HOSTS=localhost node dist/Portafolio-v3/server/server.mjs"
   },
   "prettier": {
     "printWidth": 100,
